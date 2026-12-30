@@ -1,3 +1,10 @@
+"""Write the bus's one-sentence excuse to /output/entry.txt.
+
+The sentence is spoken by the bus itself: it saw the rider waving, but
+its timetable said "express" and it was too committed to the schedule
+to brake, so it panicked and kept rolling.
+"""
+
 import os
 
 SENTENCE = (
